@@ -1,0 +1,35 @@
+:root{--navy:#0B1B3A;--amber:#FFB020;--white:#fff;--ink:#0B1B3A;--muted:#41506b;--line:#d9dee8;--soft:#f4f6fa}
+*{box-sizing:border-box}
+body{margin:0;font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--white)}
+a{color:var(--navy);text-decoration-color:var(--amber);text-underline-offset:.15em}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+.wide{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+header.site{background:var(--navy);color:var(--white)}
+header.site .wide{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-top:1rem;padding-bottom:1rem}
+header.site a{color:var(--white);text-decoration:none}
+.wordmark{font-weight:700;font-size:1.25rem}
+header.site nav a{margin-left:1.25rem}
+.hero{background:var(--navy);color:var(--white);text-align:center;padding:1.5rem 0 2.5rem}
+.hero h1{font-size:2rem;line-height:1.2;margin:.5rem 0}
+.hero .result{color:var(--amber);font-size:1.5rem;font-weight:700;margin:.5rem 0}
+.hero img{margin:1.5rem auto 0;border-radius:.6rem}
+h1{line-height:1.2}
+h2{margin-top:2.25rem;line-height:1.25}
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:2rem 0}
+.benefits div{background:var(--soft);border-radius:.6rem;padding:1rem 1.25rem}
+.benefits h3{margin:.25rem 0}
+.benefits p{margin:.25rem 0;color:var(--muted)}
+.shots{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center}
+figure{margin:0;width:12.5rem}
+figure img{border:1px solid var(--line);border-radius:1rem}
+figcaption{color:var(--muted);font-size:.95rem;text-align:center;margin-top:.5rem}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:.5rem .6rem;text-align:left}
+details{border-bottom:1px solid var(--line);padding:.75rem 0}
+summary{cursor:pointer;font-weight:600}
+.note{color:var(--muted);font-size:.95rem}
+.cta{background:var(--soft);border-radius:.6rem;padding:1.25rem;text-align:center;margin:2.5rem 0}
+.cta p{margin:.25rem 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PicLimit support</title>
+  <meta name="description" content="Help with PicLimit: saving, size limits, formats, free images and purchases.">
+  <link rel="canonical" href="https://piclimit.com/support/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PicLimit support">
+  <meta property="og:description" content="Help with PicLimit: saving, size limits, formats, free images and purchases.">
+  <meta property="og:url" content="https://piclimit.com/support/">
+  <meta property="og:image" content="https://piclimit.com/assets/mac-results.jpg">
+  <link rel="stylesheet" href="/style.css">
+  <!-- TODO after the App Store Connect record exists: favicon from the app icon, and the Smart App Banner:
+       <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
+</head>
+<body>
+  <header class="site">
+    <div class="wide">
+      <a class="wordmark" href="/">PicLimit</a>
+      <nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <h1>Support</h1>
+      <!-- TODO BEFORE LAUNCH: Apple requires real contact details. Add a working email address here and on the privacy page. -->
+      <p><strong>Contact address: not set up yet.</strong></p>
+      <p>When you write, include your device, its system version, the size limit you chose and the message PicLimit showed. Please don't send a private photo unless you want us to see it.</p>
+      <h2>Common questions</h2>
+      <details><summary>A photo can't fit my limit.</summary><p>PicLimit shows the smallest acceptable size. Save it over your limit, skip it, pick a larger limit, or crop the photo first.</p></details>
+      <details><summary>My upload form says the file is too big or the wrong type.</summary><p>Use JPEG, not HEIC. On iPhone or iPad, use Save to Files and upload that file; Photos may change a photo when you share it from there. Check whether the form counts 1 KB as 1,000 or 1,024 bytes: PicLimit uses 1,000, so its files fit either way.</p></details>
+      <details><summary>Which files can it open?</summary><p>JPEG, PNG and HEIC. RAW files are not supported. For an image with several frames, only the first is used.</p></details>
+      <details><summary>What happened to the transparent background?</summary><p>It becomes white.</p></details>
+      <details><summary>Why does my HDR photo look different?</summary><p>HDR photos are saved in standard range.</p></details>
+      <details><summary>Does it change my original?</summary><p>No. PicLimit writes a new file and never overwrites an existing one.</p></details>
+      <details><summary>How do free images work?</summary><p>Each device has 5. One is used when a converted photo that fits its limit is saved, or a share of it completes. Originals kept unchanged and saves over the limit don't count.</p></details>
+      <details><summary>How do I restore a purchase?</summary><p>Open the unlock sheet and choose Restore Purchases. On Mac it is also in the app menu. Use the same Apple Account you bought with.</p></details>
+      <details><summary>How do I get a refund?</summary><p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>Sizes: <a href="/compress-photo-to-100kb/">100 KB</a> · <a href="/compress-photo-to-200kb/">200 KB</a> · <a href="/compress-photo-to-500kb/">500 KB</a> · <a href="/compress-photo-to-1mb/">1 MB</a> · <a href="/compress-photo-to-2mb/">2 MB</a></p>
+      <p>© <span id="copyright-year">2026</span> Michael S. Lewis. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

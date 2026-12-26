@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compress a photo to 500 KB on iPhone and Mac | PicLimit</title>
+  <meta name="description" content="How to make a photo fit under 500 KB on iPhone and Mac with PicLimit, with measured results from real iPhone photos.">
+  <link rel="canonical" href="https://piclimit.com/compress-photo-to-500kb/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Compress a photo to 500 KB on iPhone and Mac | PicLimit">
+  <meta property="og:description" content="How to make a photo fit under 500 KB on iPhone and Mac with PicLimit, with measured results from real iPhone photos.">
+  <meta property="og:url" content="https://piclimit.com/compress-photo-to-500kb/">
+  <meta property="og:image" content="https://piclimit.com/assets/mac-results.jpg">
+  <link rel="stylesheet" href="/style.css">
+  <!-- TODO after the App Store Connect record exists: favicon from the app icon, and the Smart App Banner:
+       <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
+</head>
+<body>
+  <header class="site">
+    <div class="wide">
+      <a class="wordmark" href="/">PicLimit</a>
+      <nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <h1>Compress a photo to 500 KB</h1>
+      <p>Here 500 KB means 500,000 bytes. PicLimit makes the file that size or smaller and shows the exact result.</p>
+
+      <h2>On iPhone or iPad</h2>
+      <ol>
+        <li>Open PicLimit and tap <strong>Choose from Photos</strong> or <strong>Choose from Files</strong>.</li>
+        <li>Set <strong>Size limit</strong> to <strong>500 KB</strong>. Leave <strong>Format</strong> on JPEG for upload forms.</li>
+        <li>Tap <strong>Compress</strong>.</li>
+        <li>Check the size shown, then tap <strong>Save to Files</strong>, <strong>Save to Photos</strong> or <strong>Share</strong>. For uploads, Save to Files keeps the exact file; Photos may change a photo when you share it from there.</li>
+      </ol>
+
+      <h2>On Mac</h2>
+      <ol>
+        <li>Drag photos into PicLimit, or choose <strong>Open Files…</strong></li>
+        <li>Set <strong>Size limit</strong> to <strong>500 KB</strong>. Leave <strong>Format</strong> on JPEG for upload forms.</li>
+        <li>Click <strong>Compress</strong>.</li>
+        <li>Click <strong>Save All…</strong> and pick a folder. Your originals are not changed.</li>
+      </ol>
+
+      <h2>Measured at 500 KB</h2>
+      <p>For example, a 12 MP iPhone photo came out at 499.2 KB, 1600×1200.</p>
+      <div class="table">
+        <table>
+          <tr><th>Photo from an iPhone 14 Pro</th><th>Result at 500 KB</th><th>Pixels</th></tr>
+          <tr><td>A (HEIC, 4032×3024, 2,144.6 KB)</td><td>499.2 KB (499,205 bytes)</td><td>1600×1200</td></tr>
+          <tr><td>B (a crop, saved as JPEG, 2499×1573, 632.9 KB)</td><td>499.8 KB (499,868 bytes)</td><td>2499×1573</td></tr>
+          <tr><td>C (JPEG (HDR), 4032×3024, 3,170.9 KB)</td><td>473.7 KB (473,707 bytes)</td><td>1600×1200</td></tr>
+        </table>
+      </div>
+      <p class="note">Measured with PicLimit's compression engine on a Mac: JPEG output, location removed, date kept (A and C on December 21, 2026; B on December 26). Your photos will differ, and results on iPhone can differ slightly.</p>
+
+      <h2>If a photo can't fit</h2>
+      <p>PicLimit does not damage a photo badly to reach a number. It says the photo can't fit and shows the smallest acceptable size. You can save it at that size, over your limit, or skip it. You can also try a larger limit, if whatever you're uploading to allows one. Cropping the photo first leaves less to fit.</p>
+
+      <h2>Questions</h2>
+      <details><summary>Is the result really under the limit?</summary><p>PicLimit measures the file it writes. A result marked as under the limit is that many bytes on disk. If you chose to save one over the limit, it is labelled that way.</p></details>
+      <details><summary>Will the photo get smaller in pixels?</summary><p>It can. To keep it looking reasonable, PicLimit may reduce the dimensions as well as the JPEG quality. The new dimensions are shown.</p></details>
+      <details><summary>Should I use JPEG or HEIC?</summary><p>Give upload forms JPEG, the default. HEIC is optional and meant for Apple devices; it keeps more detail at the same limit.</p></details>
+      <details><summary>Are my photos uploaded?</summary><p>No. PicLimit processes them on your device. See <a href="/privacy/">Privacy</a>.</p></details>
+      <details><summary>What does it cost?</summary><p>5 images are free on each device. After that, a one-time $7.99 purchase (US price) unlocks unlimited photos. No subscription.</p></details>
+
+      <div class="cta">
+        <p><strong>PicLimit is not on the App Store yet.</strong></p>
+        <p>For iPhone, iPad and Mac. 5 free images on each device, then a one-time $7.99 purchase (US price) unlocks unlimited photos. No subscription.</p>
+        <!-- TODO: replace the first line with the App Store badge and link once the app record exists. -->
+      </div>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>Sizes: <a href="/compress-photo-to-100kb/">100 KB</a> · <a href="/compress-photo-to-200kb/">200 KB</a> · <a href="/compress-photo-to-500kb/">500 KB</a> · <a href="/compress-photo-to-1mb/">1 MB</a> · <a href="/compress-photo-to-2mb/">2 MB</a></p>
+      <p>© <span id="copyright-year">2026</span> Michael S. Lewis. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PicLimit: compress photos to a size limit in KB or MB</title>
+  <meta name="description" content="Pick a limit like 200 KB. PicLimit makes each photo fit under it, shows the real final size, and tells you when it can't. On your device.">
+  <link rel="canonical" href="https://piclimit.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PicLimit: compress photos to a size limit in KB or MB">
+  <meta property="og:description" content="Pick a limit like 200 KB. PicLimit makes each photo fit under it, shows the real final size, and tells you when it can't. On your device.">
+  <meta property="og:url" content="https://piclimit.com/">
+  <meta property="og:image" content="https://piclimit.com/assets/mac-results.jpg">
+  <link rel="stylesheet" href="/style.css">
+  <!-- TODO after the App Store Connect record exists: favicon from the app icon, and the Smart App Banner:
+       <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
+</head>
+<body>
+  <header class="site">
+    <div class="wide">
+      <a class="wordmark" href="/">PicLimit</a>
+      <nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wide">
+        <h1>Make a photo fit under a size limit</h1>
+        <p class="result">632.9 KB → 197.6 KB, with a 200 KB limit</p>
+        <p>Pick a limit in KB or MB. PicLimit fits each photo under it and shows the real final size.</p>
+        <img src="/assets/mac-results.jpg" width="1440" height="916" alt="PicLimit on Mac: three photos, each under a 200 KB limit, with exact sizes and dimensions">
+      </div>
+    </section>
+    <div class="wrap">
+      <div class="benefits">
+        <div><h3>The real size, shown</h3><p>Each result lists its size in KB and in bytes, and its new dimensions.</p></div>
+        <div><h3>A plain answer when it can't</h3><p>PicLimit shows the smallest acceptable size. You save it over the limit or skip it.</p></div>
+        <div><h3>On your device</h3><p>No account, no ads, no analytics. PicLimit uploads nothing.</p></div>
+        <div><h3>Location removed by default</h3><p>Choose "Keep location" if you want it. Originals are never changed.</p></div>
+      </div>
+
+      <div class="shots">
+        <figure><img src="/assets/iphone-batch.jpg" width="660" height="1434" alt="Choosing a 200 KB limit and JPEG on iPhone"><figcaption>Pick a limit and a format</figcaption></figure>
+        <figure><img src="/assets/iphone-results.jpg" width="660" height="1434" alt="Three results under 200 KB on iPhone"><figcaption>See each final size</figcaption></figure>
+        <figure><img src="/assets/iphone-cantfit.jpg" width="660" height="1434" alt="A message on iPhone saying the photos can't fit 10 KB"><figcaption>Told plainly when it can't fit</figcaption></figure>
+      </div>
+
+      <h2>Choose your limit</h2>
+      <ul>
+        <li><a href="/compress-photo-to-100kb/">Compress a photo to 100 KB</a></li>
+        <li><a href="/compress-photo-to-200kb/">Compress a photo to 200 KB</a></li>
+        <li><a href="/compress-photo-to-500kb/">Compress a photo to 500 KB</a></li>
+        <li><a href="/compress-photo-to-1mb/">Compress a photo to 1 MB</a></li>
+        <li><a href="/compress-photo-to-2mb/">Compress a photo to 2 MB</a></li>
+      </ul>
+      <p>Or enter your own limit from 10 KB to 50 MB. 1 KB is 1,000 bytes and 1 MB is 1,000,000 bytes.</p>
+      <p>Opens JPEG, PNG and HEIC (not RAW). Saves JPEG, the default, which is the one to give upload forms; HEIC is optional, for Apple devices. Requires iOS or iPadOS 18, or macOS 15, or later.</p>
+
+      <div class="cta">
+        <p><strong>PicLimit is not on the App Store yet.</strong></p>
+        <p>For iPhone, iPad and Mac. 5 free images on each device, then a one-time $7.99 purchase (US price) unlocks unlimited photos. No subscription.</p>
+        <!-- TODO: replace the first line with the App Store badge and link once the app record exists. -->
+      </div>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>Sizes: <a href="/compress-photo-to-100kb/">100 KB</a> · <a href="/compress-photo-to-200kb/">200 KB</a> · <a href="/compress-photo-to-500kb/">500 KB</a> · <a href="/compress-photo-to-1mb/">1 MB</a> · <a href="/compress-photo-to-2mb/">2 MB</a></p>
+      <p>© <span id="copyright-year">2026</span> Michael S. Lewis. All rights reserved.</p>
+      <p>Apple, iPhone, iPad, Mac, and macOS are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
