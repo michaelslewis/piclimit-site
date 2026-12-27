@@ -1,15 +1,16 @@
 # piclimit.com
 
-Static HTML and CSS. No framework, build step, cookies or analytics. Not deployed, and there is no remote.
+The website for PicLimit, an app for iPhone, iPad and Mac that makes photos fit under a size limit you choose.
 
-Preview: `python3 -m http.server 8000`, then open http://localhost:8000.
+The site is static HTML hosted on GitHub Pages.
 
-`favicon.ico` (16, 32, 48 px) and `apple-touch-icon.png` (180 px) are made from `brand/icon/piclimit-icon-ios-1024.png` in the piclimit repo.
+## Layout
 
-## Before launch
-- Check that mail sent to hello@piclimit.com arrives.
-- After the App Store Connect record exists: App Store badge and link, Smart App Banner.
-- Pick hosting. `CNAME` assumes GitHub Pages, like vidlimit.com.
-- The screenshots in `assets/` show the demo photo, `brand/demo-photo/bridge-demo.jpg` in the piclimit repo.
-
-Measured numbers come from `verification/size-table.md` in the piclimit repo. Do not edit them by hand without re-measuring.
+- `index.html`: home page
+- `compress-photo-to-*/`: one page for each size limit
+- `support/` and `privacy/`: support and privacy policy
+- `404.html`: page not found
+- `assets/`: screenshots
+- `style.css`: shared styles
+- `favicon.ico` and `apple-touch-icon.png`: icons
+- `CNAME`, `robots.txt` and `sitemap.xml`: domain and search engine files

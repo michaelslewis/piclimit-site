@@ -13,6 +13,7 @@ header.site nav a{margin-left:1.25rem}
 .hero{background:var(--navy);color:var(--white);text-align:center;padding:1.5rem 0 2.5rem}
 .hero h1{font-size:2rem;line-height:1.2;margin:.5rem 0}
 .hero .result{color:var(--amber);font-size:1.5rem;font-weight:700;margin:.5rem 0}
+.hero .note{color:var(--line);margin:0 0 .5rem}
 .hero img{margin:1.5rem auto 0;border-radius:.6rem}
 h1{line-height:1.2}
 h2{margin-top:2.25rem;line-height:1.25}
