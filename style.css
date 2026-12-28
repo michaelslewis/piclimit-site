@@ -1,20 +1,24 @@
-:root{--navy:#0B1B3A;--amber:#FFB020;--white:#fff;--ink:#0B1B3A;--muted:#41506b;--line:#d9dee8;--soft:#f4f6fa}
+:root{--violet:#4A2A8A;--amber:#FFB020;--white:#fff;--ink:#1E0F45;--muted:#544A70;--line:#E2DCEF;--soft:#F6F4FA}
 *{box-sizing:border-box}
 body{margin:0;font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--white)}
-a{color:var(--navy);text-decoration-color:var(--amber);text-underline-offset:.15em}
+a{color:var(--ink);text-decoration-color:var(--amber);text-underline-offset:.15em}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
 .wide{max-width:60rem;margin:0 auto;padding:0 1.25rem}
-header.site{background:var(--navy);color:var(--white)}
+header.site{background:var(--violet);color:var(--white)}
 header.site .wide{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-top:1rem;padding-bottom:1rem}
 header.site a{color:var(--white);text-decoration:none}
 .wordmark{font-weight:700;font-size:1.25rem}
 header.site nav a{margin-left:1.25rem}
-.hero{background:var(--navy);color:var(--white);text-align:center;padding:1.5rem 0 2.5rem}
+.hero{background:var(--violet);color:var(--white);text-align:center;padding:1.5rem 0 2.5rem}
 .hero h1{font-size:2rem;line-height:1.2;margin:.5rem 0}
 .hero .result{color:var(--amber);font-size:1.5rem;font-weight:700;margin:.5rem 0}
 .hero .note{color:var(--line);margin:0 0 .5rem}
 .hero img{margin:1.5rem auto 0;border-radius:.6rem}
+.hero-media{background:#fff;margin:-1.5rem 0 1.5rem}
+.hero .hero-loop,.hero .hero-still{display:block;width:100%;max-width:1600px;height:auto;max-height:max(min(40rem,calc(100vh - 18rem)),calc(min(100vw,1600px)*.42));object-fit:cover;margin:0 auto;border-radius:0}
+.hero .hero-still{display:none}
+@media (prefers-reduced-motion:reduce){.hero .hero-loop{display:none}.hero .hero-still{display:block}}
 h1{line-height:1.2}
 h2{margin-top:2.25rem;line-height:1.25}
 .benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:2rem 0}

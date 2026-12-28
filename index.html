@@ -26,6 +26,13 @@
   </header>
   <main>
     <section class="hero">
+      <div class="hero-media">
+        <video class="hero-loop" autoplay muted playsinline preload="auto" width="1584" height="780" poster="/assets/piclimit-hero-poster.png" aria-label="Two amber hands squeezing a frame labeled PicLimit, as if pressing it down to fit a size limit.">
+          <source src="/assets/piclimit-squeeze-loop.webm" type="video/webm">
+          <source src="/assets/piclimit-squeeze-loop.mp4" type="video/mp4">
+        </video>
+        <img class="hero-still" src="/assets/piclimit-hero-final.png" alt="Two amber hands squeezing a frame labeled PicLimit, as if pressing it down to fit a size limit." width="1584" height="780">
+      </div>
       <div class="wide">
         <h1>Make a photo fit under a size limit</h1>
         <p class="result">632.9 KB → 197.6 KB, with a 200 KB limit</p>
@@ -74,5 +81,6 @@
     </div>
   </footer>
   <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
+  <script>(function(){var v=document.querySelector(".hero-loop");if(v&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();}})();</script>
 </body>
 </html>
